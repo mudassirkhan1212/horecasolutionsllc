@@ -1,0 +1,384 @@
+Uri: https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\npm\swiper@11\swiper-bundle.min.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\npm\swiper@11\swiper-element-bundle.min.js
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVc.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf
+Content Type: font/ttf
+
+Uri: https://infosystechllc.com/
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\index.htm
+Content Type: text/html
+
+Uri: https://infosystechllc.com/about-us.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\about-us.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/book-editing.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\book-editing.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/book-marketing.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\book-marketing.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/book-publishing.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\book-publishing.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/brand-identity.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\brand-identity.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/contact.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\contact.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/css/bootstrap.min.css
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://infosystechllc.com/css/fontawesome-all.min.css
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\css\fontawesome-all.min.css
+Content Type: text/css
+
+Uri: https://infosystechllc.com/css/styles.css
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\css\styles.css
+Content Type: text/css
+
+Uri: https://infosystechllc.com/css/swiper.css
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\css\swiper.css
+Content Type: text/css
+
+Uri: https://infosystechllc.com/digital-marketing.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\digital-marketing.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/e-commerce-solutions.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\e-commerce-solutions.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/images/article-details-large.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\article-details-large.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/article-details-small.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\article-details-small.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/b-design1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\b-design1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/bk-sl1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\bk-sl1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/book-mark-ser.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\book-mark-ser.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/book-pub-ser.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\book-pub-ser.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Brand-Identity/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Brand-Identity\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Brand-Identity/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Brand-Identity\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Brand-Identity/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Brand-Identity\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Brand-Identity/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Brand-Identity\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/contactarea.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\contactarea.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-3.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-3.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-4.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-4.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-5.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-5.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/customer-logo-6.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\customer-logo-6.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/details-2-background.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\details-2-background.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Digital-Marketing/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Digital-Marketing\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Digital-Marketing/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Digital-Marketing\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Digital-Marketing/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Digital-Marketing\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Digital-Marketing/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Digital-Marketing\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/E-commerce-Solutions/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\E-commerce-Solutions\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/E-commerce-Solutions/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\E-commerce-Solutions\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/E-commerce-Solutions/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\E-commerce-Solutions\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/E-commerce-Solutions/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\E-commerce-Solutions\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/favi.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\favi.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/features-background.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\features-background.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/header-background.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\header-background.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/invitation-background.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\invitation-background.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/logo.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\logo.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Mobile-App-Development/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Mobile-App-Development\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Mobile-App-Development/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Mobile-App-Development\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Mobile-App-Development/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Mobile-App-Development\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Mobile-App-Development/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Mobile-App-Development\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/quotes.svg
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\quotes.svg
+Content Type: image/svg+xml
+
+Uri: https://infosystechllc.com/images/up-arrow.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\up-arrow.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Video-Animation/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Video-Animation\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Video-Animation/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Video-Animation\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Video-Animation/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Video-Animation\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Video-Animation/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Video-Animation\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Web-Development/details-1.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Web-Development\details-1.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Web-Development/details-2.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Web-Development\details-2.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Web-Development/features-dashboard.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Web-Development\features-dashboard.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/images/Web-Development/header-image.webp
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\images\Web-Development\header-image.webp
+Content Type: image/webp
+
+Uri: https://infosystechllc.com/js/bootstrap.min.js
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\js\bootstrap.min.js
+Content Type: application/javascript
+
+Uri: https://infosystechllc.com/js/scripts.js
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\js\scripts.js
+Content Type: application/javascript
+
+Uri: https://infosystechllc.com/js/swiper.min.js
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\js\swiper.min.js
+Content Type: application/javascript
+
+Uri: https://infosystechllc.com/mobile-app-development.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\mobile-app-development.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/privacy.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\privacy.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/sms-privacy-policy.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\sms-privacy-policy.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/terms.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\terms.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/video-animation.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\video-animation.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/Web-Development.php
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\Web-Development.php.html
+Content Type: text/html
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.eot
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.eot?
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.svg
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.woff
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://infosystechllc.com/webfonts/fa-brands-400.woff2
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.eot
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.eot?
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.svg
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.woff
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://infosystechllc.com/webfonts/fa-regular-400.woff2
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.eot
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.eot?
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.svg
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.ttf
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.woff
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://infosystechllc.com/webfonts/fa-solid-900.woff2
+File Name: C:\xampp\htdocs\new_arham\brand\horeca_solutions_llc\infosystechllc.com\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
